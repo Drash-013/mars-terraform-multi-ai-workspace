@@ -1,0 +1,1 @@
+Full customized kickoff script with 4 agents and phase prompts (content too long for this call - full version in local dir)
